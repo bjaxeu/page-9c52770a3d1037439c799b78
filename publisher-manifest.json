@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "780663fccd0a1c9ac31e460e",
+  "owner": "bjaxeu",
+  "repo": "page-9c52770a3d1037439c799b78",
+  "title": "speedtv",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9c52770a3d1037439c799b78",
+      "a": "speedtv",
+      "b": "2027最新官网",
+      "entity": "speedtv",
+      "brand": "speedtv",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e5b0ab4caab9a7cfc23a58947a72d5d7b134942f570e3e81cd10b269d92e0840",
+      "content": {
+        "primary_entity": "speedtv",
+        "keyword1": "speedtv",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，手机、电脑与路由器各有适配版本。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "对比流量、设备数与线路，选择匹配日常场景的套餐。",
+          "AI_CLOSING_TITLE": "选对套餐更顺畅",
+          "AI_DESCRIPTION": "，围绕多设备在线与套餐选择设计，提供基础版、旗舰版与团队版三档方案，覆盖每月 100GB 到 1000GB 流量，支持 3 至 20 台设备同时连接，适合个人、家庭与小型团队按需订阅。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度与订阅周期三个角度快速定位合适方案。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版适合单人手机与笔记本使用，旗舰版覆盖多设备与流媒体，团队版满足二十台设备同时在线。",
+          "AI_FEATURE_TEXT_2": "每月流量从 100GB 起步，旗舰版 300GB，团队版 1000GB，按日常视频、游戏与办公用量选择。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更划算，基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850，可按预算锁定周期。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TITLE_2": "按流量估需求",
+          "AI_FEATURE_TITLE_3": "按周期定预算",
+          "AI_GUIDE_INTRO": "三步完成套餐选择与订阅配置，按客户端文档操作即可。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "speedtv 提供多档海外加速订阅方案，覆盖基础版、旗舰版与团队版，流量从每月 100GB 到 1000GB，支持多设备同时在线，适合按设备数量与用量灵活选择。",
+          "AI_HERO_SUBTITLE": "多档套餐匹配设备需求",
+          "AI_HIGHLIGHT_1": "三档套餐按设备数区分",
+          "AI_HIGHLIGHT_2": "年付方案降低月均成本",
+          "AI_HIGHLIGHT_3": "多平台客户端可选",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850，流量与设备数逐档递增。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常在线设备数量与流量需求，在基础版、旗舰版与团队版之间确定订阅档位。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本要求，查看对应平台的适配说明与连接方式。",
+          "AI_STEP_TEXT_3": "依据所选客户端的配置文档导入订阅信息，完成节点选择与连接设置。",
+          "AI_STEP_TITLE_1": "确定套餐档位",
+          "AI_STEP_TITLE_2": "查看设备适配",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "speedtv 多设备加速",
+          "AI_FAQ_ANSWER_1": "按照月流量需求来选：每月约 100GB 选基础版，300GB 左右推荐旗舰版，1000GB 且设备众多则考虑团队版。",
+          "AI_FAQ_ANSWER_2": "可以。基础版支持 3 台，旗舰版支持 5 台，团队版最高支持 20 台设备同时在线。",
+          "AI_FAQ_ANSWER_3": "客户端连接后会自动拉取订阅节点，无需手动逐条添加。更换设备时重新导入订阅链接即可。",
+          "AI_FAQ_ANSWER_4": "有。按年付基础版为 150 元，旗舰版为 350 元，团队版为 850 元，比按月支付更划算。",
+          "AI_FAQ_ANSWER_5": "旗舰版使用 IPLC 专线并针对游戏加速优化，延迟表现通常优于基础版的普通线路节点池。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "怎么根据自己的流量需求选套餐？",
+          "AI_FAQ_QUESTION_2": "一个订阅可以同时在多台设备上使用吗？",
+          "AI_FAQ_QUESTION_3": "换设备后需要重新配置节点吗？",
+          "AI_FAQ_QUESTION_4": "按年付和按月付有什么区别？",
+          "AI_FAQ_QUESTION_5": "团队版和旗舰版在游戏加速上有什么不同？",
+          "AI_FAQ_TITLE": "常见问题解答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--mielink-sx8lt421a.com",
+    "host": "xn--mielink-sx8lt421a.com"
+  },
+  "file_hashes": {
+    "index.html": "d1f975aabac788241afb43064736831f0a901e52030d3738b8ebde3621563042",
+    "sitemap.xml": "ddd67b34aaf7c164656543610a5291bb981dd4ffd7f8a43748319ead0e0fd3dd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "643fb7ad33a43455d86b95620b9bec4e188ec96f34063c57b7ac67a9ae10341e",
+    "robots.txt": "2ce9e329bfce824bfa064e47c1027976221e0b9c233bf0058b306b94e3913e9b",
+    "c0d6bbf6639c7a80ab299cd3416761b9.txt": "f47a5c5101570f2af36858c4e3fbb7ff76d3a326fdd861375484671f3dcbe0c4"
+  },
+  "revision": "cd75197ca5dd201ab08de27a67a7edc04027edea2e8be8c9b1cc32c4973cf398"
+}
